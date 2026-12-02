@@ -1,0 +1,21 @@
+wave,year,dimension,n,weighted_percent
+3.0,1996.0,Believing ALT — religious person (F034),2534,64.28571428571429
+3.0,1996.0,Believing — belief in God (F050),2377,76.52503155237694
+3.0,1996.0,Belonging ALT — missing counted as no,2811,62.504446816079685
+3.0,1996.0,"Belonging — denomination (F025, missing excluded)",2658,66.10233258088789
+3.0,1996.0,Practice — services at least monthly (F028),2728,17.595307917888565
+5.0,2006.0,Believing ALT — religious person (F034),921,80.69665816282357
+5.0,2006.0,Believing — belief in God (F050),0,
+5.0,2006.0,Belonging ALT — missing counted as no,1000,69.23458900004964
+5.0,2006.0,"Belonging — denomination (F025, missing excluded)",953,72.91569304083502
+5.0,2006.0,Practice — services at least monthly (F028),965,21.55667899474471
+6.0,2011.0,Believing ALT — religious person (F034),1500,68.2539772380932
+6.0,2011.0,Believing — belief in God (F050),1500,87.8240473761172
+6.0,2011.0,Belonging ALT — missing counted as no,1500,85.05044854183107
+6.0,2011.0,"Belonging — denomination (F025, missing excluded)",1500,85.05044854183107
+6.0,2011.0,Practice — services at least monthly (F028),1500,24.0574899148923
+7.0,2020.0,Believing ALT — religious person (F034),1184,64.5991203869844
+7.0,2020.0,Believing — belief in God (F050),1162,84.0936028382521
+7.0,2020.0,Belonging ALT — missing counted as no,1289,76.27059162402239
+7.0,2020.0,"Belonging — denomination (F025, missing excluded)",1017,97.03124151518881
+7.0,2020.0,Practice — services at least monthly (F028),1253,34.79233807594954

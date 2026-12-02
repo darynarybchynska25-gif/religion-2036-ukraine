@@ -1,0 +1,161 @@
+wave,year,birth_cohort,dimension,n,weighted_percent,small_n
+3.0,1996.0,1900s,Believing ALT — religious person (F034),6,100.0,True
+3.0,1996.0,1900s,Believing — belief in God (F050),6,100.0,True
+3.0,1996.0,1900s,Belonging ALT — missing counted as no,6,100.0,True
+3.0,1996.0,1900s,"Belonging — denomination (F025, missing excluded)",6,100.0,True
+3.0,1996.0,1900s,Practice — services at least monthly (F028),5,0.0,True
+3.0,1996.0,1910s,Believing ALT — religious person (F034),75,84.0,False
+3.0,1996.0,1910s,Believing — belief in God (F050),70,91.42857142857143,False
+3.0,1996.0,1910s,Belonging ALT — missing counted as no,75,88.0,False
+3.0,1996.0,1910s,"Belonging — denomination (F025, missing excluded)",72,91.66666666666666,False
+3.0,1996.0,1910s,Practice — services at least monthly (F028),74,24.324324324324326,False
+3.0,1996.0,1920s,Believing ALT — religious person (F034),260,72.6923076923077,False
+3.0,1996.0,1920s,Believing — belief in God (F050),249,83.93574297188755,False
+3.0,1996.0,1920s,Belonging ALT — missing counted as no,283,72.43816254416961,False
+3.0,1996.0,1920s,"Belonging — denomination (F025, missing excluded)",272,75.36764705882352,False
+3.0,1996.0,1920s,Practice — services at least monthly (F028),277,24.548736462093864,False
+3.0,1996.0,1930s,Believing ALT — religious person (F034),412,63.834951456310684,False
+3.0,1996.0,1930s,Believing — belief in God (F050),390,74.61538461538461,False
+3.0,1996.0,1930s,Belonging ALT — missing counted as no,447,64.20581655480984,False
+3.0,1996.0,1930s,"Belonging — denomination (F025, missing excluded)",427,67.21311475409836,False
+3.0,1996.0,1930s,Practice — services at least monthly (F028),439,21.867881548974943,False
+3.0,1996.0,1940s,Believing ALT — religious person (F034),407,59.7051597051597,False
+3.0,1996.0,1940s,Believing — belief in God (F050),375,74.13333333333333,False
+3.0,1996.0,1940s,Belonging ALT — missing counted as no,446,64.34977578475336,False
+3.0,1996.0,1940s,"Belonging — denomination (F025, missing excluded)",430,66.74418604651163,False
+3.0,1996.0,1940s,Practice — services at least monthly (F028),430,16.511627906976745,False
+3.0,1996.0,1950s,Believing ALT — religious person (F034),576,61.63194444444444,False
+3.0,1996.0,1950s,Believing — belief in God (F050),537,72.99813780260708,False
+3.0,1996.0,1950s,Belonging ALT — missing counted as no,655,57.55725190839694,False
+3.0,1996.0,1950s,"Belonging — denomination (F025, missing excluded)",612,61.60130718954249,False
+3.0,1996.0,1950s,Practice — services at least monthly (F028),633,14.84992101105845,False
+3.0,1996.0,1960s,Believing ALT — religious person (F034),477,63.102725366876314,False
+3.0,1996.0,1960s,Believing — belief in God (F050),453,76.15894039735099,False
+3.0,1996.0,1960s,Belonging ALT — missing counted as no,542,57.7490774907749,False
+3.0,1996.0,1960s,"Belonging — denomination (F025, missing excluded)",505,61.98019801980198,False
+3.0,1996.0,1960s,Practice — services at least monthly (F028),524,16.603053435114504,False
+3.0,1996.0,1970s,Believing ALT — religious person (F034),321,65.10903426791276,False
+3.0,1996.0,1970s,Believing — belief in God (F050),297,78.78787878787878,False
+3.0,1996.0,1970s,Belonging ALT — missing counted as no,357,60.50420168067227,False
+3.0,1996.0,1970s,"Belonging — denomination (F025, missing excluded)",334,64.67065868263472,False
+3.0,1996.0,1970s,Practice — services at least monthly (F028),346,13.294797687861271,False
+5.0,2006.0,1910s,Believing ALT — religious person (F034),2,59.38701147649725,True
+5.0,2006.0,1910s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1910s,Belonging ALT — missing counted as no,2,100.0,True
+5.0,2006.0,1910s,"Belonging — denomination (F025, missing excluded)",2,100.0,True
+5.0,2006.0,1910s,Practice — services at least monthly (F028),2,0.0,True
+5.0,2006.0,1920s,Believing ALT — religious person (F034),23,75.95296035179021,True
+5.0,2006.0,1920s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1920s,Belonging ALT — missing counted as no,24,72.2524081941184,True
+5.0,2006.0,1920s,"Belonging — denomination (F025, missing excluded)",23,73.8046291926104,True
+5.0,2006.0,1920s,Practice — services at least monthly (F028),24,19.225765896797856,True
+5.0,2006.0,1930s,Believing ALT — religious person (F034),82,78.89102641928083,False
+5.0,2006.0,1930s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1930s,Belonging ALT — missing counted as no,83,67.11766769029924,False
+5.0,2006.0,1930s,"Belonging — denomination (F025, missing excluded)",79,72.55423994364737,False
+5.0,2006.0,1930s,Practice — services at least monthly (F028),81,20.429051736534273,False
+5.0,2006.0,1940s,Believing ALT — religious person (F034),96,86.92101325370335,False
+5.0,2006.0,1940s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1940s,Belonging ALT — missing counted as no,104,78.70000083428145,False
+5.0,2006.0,1940s,"Belonging — denomination (F025, missing excluded)",100,84.65321055821367,False
+5.0,2006.0,1940s,Practice — services at least monthly (F028),100,28.194930621451487,False
+5.0,2006.0,1950s,Believing ALT — religious person (F034),173,83.40847280032885,False
+5.0,2006.0,1950s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1950s,Belonging ALT — missing counted as no,180,75.8609631798913,False
+5.0,2006.0,1950s,"Belonging — denomination (F025, missing excluded)",174,77.87036725459366,False
+5.0,2006.0,1950s,Practice — services at least monthly (F028),175,22.178349270215783,False
+5.0,2006.0,1960s,Believing ALT — religious person (F034),162,73.71114735803641,False
+5.0,2006.0,1960s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1960s,Belonging ALT — missing counted as no,174,64.81278819639276,False
+5.0,2006.0,1960s,"Belonging — denomination (F025, missing excluded)",164,68.35459106338405,False
+5.0,2006.0,1960s,Practice — services at least monthly (F028),167,20.790520782519984,False
+5.0,2006.0,1970s,Believing ALT — religious person (F034),199,83.04082150600055,False
+5.0,2006.0,1970s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1970s,Belonging ALT — missing counted as no,223,67.59110074549099,False
+5.0,2006.0,1970s,"Belonging — denomination (F025, missing excluded)",209,71.5072574249094,False
+5.0,2006.0,1970s,Practice — services at least monthly (F028),216,19.939189267540602,False
+5.0,2006.0,1980s,Believing ALT — religious person (F034),184,79.79770548642443,False
+5.0,2006.0,1980s,Believing — belief in God (F050),0,,True
+5.0,2006.0,1980s,Belonging ALT — missing counted as no,210,61.121858408787986,False
+5.0,2006.0,1980s,"Belonging — denomination (F025, missing excluded)",202,63.81286434011546,False
+5.0,2006.0,1980s,Practice — services at least monthly (F028),200,19.235080403215612,False
+6.0,2011.0,1920s,Believing ALT — religious person (F034),38,76.25592250346003,False
+6.0,2011.0,1920s,Believing — belief in God (F050),38,88.10039035461683,False
+6.0,2011.0,1920s,Belonging ALT — missing counted as no,38,84.3856750590246,False
+6.0,2011.0,1920s,"Belonging — denomination (F025, missing excluded)",38,84.3856750590246,False
+6.0,2011.0,1920s,Practice — services at least monthly (F028),38,31.113682445148168,False
+6.0,2011.0,1930s,Believing ALT — religious person (F034),149,72.97214953017452,False
+6.0,2011.0,1930s,Believing — belief in God (F050),149,88.37928936523682,False
+6.0,2011.0,1930s,Belonging ALT — missing counted as no,149,84.17799198496773,False
+6.0,2011.0,1930s,"Belonging — denomination (F025, missing excluded)",149,84.17799198496773,False
+6.0,2011.0,1930s,Practice — services at least monthly (F028),149,32.10340694745744,False
+6.0,2011.0,1940s,Believing ALT — religious person (F034),183,69.6993374335009,False
+6.0,2011.0,1940s,Believing — belief in God (F050),183,85.02534302816784,False
+6.0,2011.0,1940s,Belonging ALT — missing counted as no,183,84.06924922614262,False
+6.0,2011.0,1940s,"Belonging — denomination (F025, missing excluded)",183,84.06924922614262,False
+6.0,2011.0,1940s,Practice — services at least monthly (F028),183,27.993161053679604,False
+6.0,2011.0,1950s,Believing ALT — religious person (F034),273,70.79532633094746,False
+6.0,2011.0,1950s,Believing — belief in God (F050),273,89.42639140424463,False
+6.0,2011.0,1950s,Belonging ALT — missing counted as no,273,86.47473758611336,False
+6.0,2011.0,1950s,"Belonging — denomination (F025, missing excluded)",273,86.47473758611336,False
+6.0,2011.0,1950s,Practice — services at least monthly (F028),273,23.653674062399364,False
+6.0,2011.0,1960s,Believing ALT — religious person (F034),226,65.52082541577178,False
+6.0,2011.0,1960s,Believing — belief in God (F050),226,88.1465350522855,False
+6.0,2011.0,1960s,Belonging ALT — missing counted as no,226,84.36593769289364,False
+6.0,2011.0,1960s,"Belonging — denomination (F025, missing excluded)",226,84.36593769289364,False
+6.0,2011.0,1960s,Practice — services at least monthly (F028),226,23.216316100422265,False
+6.0,2011.0,1970s,Believing ALT — religious person (F034),226,68.36580495707094,False
+6.0,2011.0,1970s,Believing — belief in God (F050),226,89.1945906836708,False
+6.0,2011.0,1970s,Belonging ALT — missing counted as no,226,86.64453374664947,False
+6.0,2011.0,1970s,"Belonging — denomination (F025, missing excluded)",226,86.64453374664947,False
+6.0,2011.0,1970s,Practice — services at least monthly (F028),226,22.812141501774697,False
+6.0,2011.0,1980s,Believing ALT — religious person (F034),305,64.76659966609336,False
+6.0,2011.0,1980s,Believing — belief in God (F050),305,86.0479782759455,False
+6.0,2011.0,1980s,Belonging ALT — missing counted as no,305,84.31607707929794,False
+6.0,2011.0,1980s,"Belonging — denomination (F025, missing excluded)",305,84.31607707929794,False
+6.0,2011.0,1980s,Practice — services at least monthly (F028),305,20.745446484841132,False
+6.0,2011.0,1990s,Believing ALT — religious person (F034),100,66.22498762804373,False
+6.0,2011.0,1990s,Believing — belief in God (F050),100,88.84800693998595,False
+6.0,2011.0,1990s,Belonging ALT — missing counted as no,100,84.30979133771811,False
+6.0,2011.0,1990s,"Belonging — denomination (F025, missing excluded)",100,84.30979133771811,False
+6.0,2011.0,1990s,Practice — services at least monthly (F028),100,19.862293620309668,False
+7.0,2020.0,1930s,Believing ALT — religious person (F034),24,67.89963482349457,True
+7.0,2020.0,1930s,Believing — belief in God (F050),25,92.42692762331939,True
+7.0,2020.0,1930s,Belonging ALT — missing counted as no,25,76.22761741369199,True
+7.0,2020.0,1930s,"Belonging — denomination (F025, missing excluded)",19,100.0,True
+7.0,2020.0,1930s,Practice — services at least monthly (F028),24,16.669300135903732,True
+7.0,2020.0,1940s,Believing ALT — religious person (F034),94,81.47822691087417,False
+7.0,2020.0,1940s,Believing — belief in God (F050),94,91.50540901889636,False
+7.0,2020.0,1940s,Belonging ALT — missing counted as no,99,84.23416042494172,False
+7.0,2020.0,1940s,"Belonging — denomination (F025, missing excluded)",87,96.67544456185819,False
+7.0,2020.0,1940s,Practice — services at least monthly (F028),92,56.92445303728127,False
+7.0,2020.0,1950s,Believing ALT — religious person (F034),199,73.79655202624424,False
+7.0,2020.0,1950s,Believing — belief in God (F050),199,87.58314180010255,False
+7.0,2020.0,1950s,Belonging ALT — missing counted as no,210,85.95914412503133,False
+7.0,2020.0,1950s,"Belonging — denomination (F025, missing excluded)",184,97.84079118159924,False
+7.0,2020.0,1950s,Practice — services at least monthly (F028),207,47.12334521318443,False
+7.0,2020.0,1960s,Believing ALT — religious person (F034),185,65.3949704303101,False
+7.0,2020.0,1960s,Believing — belief in God (F050),186,86.16457697809612,False
+7.0,2020.0,1960s,Belonging ALT — missing counted as no,199,81.76990513904525,False
+7.0,2020.0,1960s,"Belonging — denomination (F025, missing excluded)",165,98.8688536448309,False
+7.0,2020.0,1960s,Practice — services at least monthly (F028),197,36.37013402221377,False
+7.0,2020.0,1970s,Believing ALT — religious person (F034),232,64.24235827440472,False
+7.0,2020.0,1970s,Believing — belief in God (F050),229,81.97867028377978,False
+7.0,2020.0,1970s,Belonging ALT — missing counted as no,256,74.07356903373154,False
+7.0,2020.0,1970s,"Belonging — denomination (F025, missing excluded)",196,97.26802173868533,False
+7.0,2020.0,1970s,Practice — services at least monthly (F028),250,32.75040657522116,False
+7.0,2020.0,1980s,Believing ALT — religious person (F034),248,60.73082896846945,False
+7.0,2020.0,1980s,Believing — belief in God (F050),237,82.8990113406268,False
+7.0,2020.0,1980s,Belonging ALT — missing counted as no,277,73.06961516511774,False
+7.0,2020.0,1980s,"Belonging — denomination (F025, missing excluded)",210,96.67996190476941,False
+7.0,2020.0,1980s,Practice — services at least monthly (F028),267,28.17433396853657,False
+7.0,2020.0,1990s,Believing ALT — religious person (F034),169,54.636663702247944,False
+7.0,2020.0,1990s,Believing — belief in God (F050),161,80.0567945960826,False
+7.0,2020.0,1990s,Belonging ALT — missing counted as no,187,68.24461690044802,False
+7.0,2020.0,1990s,"Belonging — denomination (F025, missing excluded)",137,93.9432275162748,False
+7.0,2020.0,1990s,Practice — services at least monthly (F028),182,23.97677263982799,False
+7.0,2020.0,2000s,Believing ALT — religious person (F034),33,36.52635653994721,False
+7.0,2020.0,2000s,Believing — belief in God (F050),31,65.87867675470247,False
+7.0,2020.0,2000s,Belonging ALT — missing counted as no,36,49.70076288808768,False
+7.0,2020.0,2000s,"Belonging — denomination (F025, missing excluded)",19,94.97188341535602,True
+7.0,2020.0,2000s,Practice — services at least monthly (F028),34,26.770558224255904,False
